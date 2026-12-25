@@ -1,47 +1,9 @@
 <div align="center">
-
-<img src="./v10_horror.gif" width="240" alt="𝓐.𝓒.𝓑" />
-
-# 𝓐.𝓒.𝓑
-
-**`Mathematician`** · **`AI Tamer`**
-
-<a href="https://promptbase.com/profile/acb?via=acb">
-  <img src="https://img.shields.io/badge/PromptBase-@acb-FF6B6B?style=for-the-badge&logo=openai&logoColor=white" alt="PromptBase" />
-</a>
-<a href="https://github.com/IACBI">
-  <img src="https://img.shields.io/badge/GitHub-IACBI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-</div>
-
----
-
-### About
-
-Mathematician by mind, prompt engineer by craft. I design prompts that get models to do exactly what they're told.
-
----
-
-### Prompt Engineering
-
-I publish and sell production-grade prompts on **PromptBase** as a verified Creator.
-
-<div align="center">
-
-<a href="https://promptbase.com/profile/acb?via=acb">
-  <img src="https://img.shields.io/badge/Rating-4.9%20%E2%98%85%20(28%20reviews)-gold?style=flat-square" alt="Rating" />
-  <img src="https://img.shields.io/badge/Status-Verified%20Creator-9B59B6?style=flat-square" alt="Creator" />
-</a>
-
-**[→ Browse my prompt store on PromptBase](https://promptbase.com/profile/acb?via=acb)**
-
-</div>
-
----
-
-<div align="center">
-
-*Leave a review on any prompt → DM your two picks and they're free.*
-
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/head-still.webp"><img src="./assets/head.webp" width="100%" align="top" alt="𝓐.𝓒.𝓑. Mathematician, AI Tamer"></picture>
+<a href="https://github.com/IACBI/kick-streamer-overlays"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/repos/kick-streamer-overlays-still.webp"><img src="./assets/repos/kick-streamer-overlays.webp" width="100%" align="top" alt="Kick Streamer Overlays"></picture></a>
+<a href="https://github.com/IACBI/seseri"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/repos/seseri-still.webp"><img src="./assets/repos/seseri.webp" width="100%" align="top" alt="Seseri"></picture></a>
+<a href="https://github.com/IACBI/matah"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/repos/matah-still.webp"><img src="./assets/repos/matah.webp" width="100%" align="top" alt="Matah"></picture></a>
+<a href="https://github.com/IACBI/matriks"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/repos/matriks-still.webp"><img src="./assets/repos/matriks.webp" width="100%" align="top" alt="Matriks"></picture></a>
+<a href="https://github.com/IACBI/promptbase-profile-exporter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/repos/promptbase-profile-exporter-still.webp"><img src="./assets/repos/promptbase-profile-exporter.webp" width="100%" align="top" alt="PromptBase Profile Exporter"></picture></a>
+<a href="https://promptbase.com/profile/acb?via=acb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/promptbase-still.webp"><img src="./assets/promptbase.webp" width="100%" align="top" alt="PromptBase: 4.8 out of 5 stars, 39 reviews"></picture></a>
 </div>
